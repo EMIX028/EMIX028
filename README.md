@@ -14,10 +14,10 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-I'm **EMIX**, a first year computer science student from France.
+I'm **EMIX**, a second year computer science student from France.
 I try to create and test everything that interests me and learn new ways of programming and creating stuff.
 
-I like high and low level programming, doing interface design, 3D modeling, animation and create some games. I use VScode, Geany, Figma, Procreate, DavinciResolve, Affinity, Blender, Fusion360 and UE5.
+I like high and low level programming, doing interface design, 3D modeling, animation and create some games. I use VScode, Geany, Figma, Procreate, DavinciResolve, Affinity, Blender, Fusion360 and UE5. Currently I use nintendo DS and LibNDS from DevKitPro to learn how to make 3d graphics game in C.
 
 <!-- ![GitHub stats](https://github-stats-md.vercel.app/api?username=EMIX028&show_icons=true&theme=dark) -->
 
